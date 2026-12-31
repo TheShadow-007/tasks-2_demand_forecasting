@@ -1,0 +1,143 @@
+promo_id,location,item_code,start_date,end_date,promo_type,cost_pct,status
+SCH-2501,WH-AMD,SF-KH-003,2025-07-02,2025-07-12,Consumer offer: price off,0.04,Closed
+SCH-2501,WH-AMD,SF-KH-004,2025-07-02,2025-07-12,Consumer offer: price off,0.04,Closed
+SCH-2501,WH-AMD,SF-NM-012,2025-07-02,2025-07-12,Consumer offer: price off,0.04,Closed
+SCH-2501,WH-AMD,SF-RS-023,2025-07-02,2025-07-12,Consumer offer: price off,0.04,Closed
+SCH-2501,WH-AMD,SF-RS-024,2025-07-02,2025-07-12,Consumer offer: price off,0.04,Closed
+SCH-2503,WH-IND,SF-BV-041,2025-07-02,2025-07-16,Distributor margin +2%,0.029,Closed
+SCH-2503,WH-IND,SF-BV-044,2025-07-02,2025-07-16,Distributor margin +2%,0.029,Closed
+SCH-2503,WH-IND,SF-BV-045,2025-07-02,2025-07-16,Distributor margin +2%,0.029,Closed
+SCH-2502,WH-PUN,SF-ST-055,2025-07-06,2025-07-13,Distributor margin +2%,0.047,Closed
+SCH-2502,WH-PUN,SF-ST-057,2025-07-06,2025-07-13,Distributor margin +2%,0.047,Closed
+SCH-2504,WH-AMD,SF-RS-021,2025-09-07,2025-09-21,Consumer offer: price off,0.053,Closed
+SCH-2504,WH-AMD,SF-RS-022,2025-09-07,2025-09-21,Consumer offer: price off,0.053,Closed
+SCH-2507,WH-PUN,SF-BV-042,2025-09-08,2025-09-22,Consumer offer: price off,0.04,Closed
+SCH-2507,WH-PUN,SF-BV-048,2025-09-08,2025-09-22,Consumer offer: price off,0.04,Closed
+SCH-2505,WH-SUR,SF-BF-031,2025-09-12,2025-09-27,Quantity slab discount,0.024,Closed
+SCH-2505,WH-SUR,SF-BF-032,2025-09-12,2025-09-27,Quantity slab discount,0.024,Closed
+SCH-2505,WH-SUR,SF-BF-033,2025-09-12,2025-09-27,Quantity slab discount,0.024,Closed
+SCH-2505,WH-SUR,SF-BF-034,2025-09-12,2025-09-27,Quantity slab discount,0.024,Closed
+SCH-2505,WH-SUR,SF-BF-035,2025-09-12,2025-09-27,Quantity slab discount,0.024,Closed
+SCH-2506,WH-BHW,SF-ST-052,2025-09-13,2025-09-23,Display contest,0.049,Closed
+SCH-2506,WH-BHW,SF-ST-055,2025-09-13,2025-09-23,Display contest,0.049,Closed
+SCH-2506,WH-BHW,SF-ST-057,2025-09-13,2025-09-23,Display contest,0.049,Closed
+SCH-2506,WH-BHW,SF-ST-059,2025-09-13,2025-09-23,Display contest,0.049,Closed
+SCH-2511,WH-PUN,SF-ST-051,2025-10-08,2025-10-18,Distributor margin +2%,0.021,Closed
+SCH-2511,WH-PUN,SF-ST-055,2025-10-08,2025-10-18,Distributor margin +2%,0.021,Closed
+SCH-2511,WH-PUN,SF-ST-057,2025-10-08,2025-10-18,Distributor margin +2%,0.021,Closed
+SCH-2511,WH-PUN,SF-ST-058,2025-10-08,2025-10-18,Distributor margin +2%,0.021,Closed
+SCH-2509,WH-SUR,SF-KH-002,2025-10-10,2025-10-20,Trade scheme 1+... free,0.056,Closed
+SCH-2509,WH-SUR,SF-KH-003,2025-10-10,2025-10-20,Trade scheme 1+... free,0.056,Closed
+SCH-2509,WH-SUR,SF-KH-004,2025-10-10,2025-10-20,Trade scheme 1+... free,0.056,Closed
+SCH-2509,WH-SUR,SF-NM-014,2025-10-10,2025-10-20,Trade scheme 1+... free,0.056,Closed
+SCH-2509,WH-SUR,SF-NM-017,2025-10-10,2025-10-20,Trade scheme 1+... free,0.056,Closed
+SCH-2508,WH-AMD,SF-BV-045,2025-10-17,2025-11-07,Trade scheme 1+... free,0.026,Closed
+SCH-2508,WH-AMD,SF-BV-048,2025-10-17,2025-11-07,Trade scheme 1+... free,0.026,Closed
+SCH-2510,WH-BHW,SF-BF-032,2025-10-19,2025-11-09,Consumer offer: price off,0.03,Closed
+SCH-2510,WH-BHW,SF-BF-034,2025-10-19,2025-11-09,Consumer offer: price off,0.03,Closed
+SCH-2510,WH-BHW,SF-BF-035,2025-10-19,2025-11-09,Consumer offer: price off,0.03,Closed
+SCH-2512,WH-AMD,SF-NM-017,2025-11-10,2025-11-24,Display contest,0.036,Closed
+SCH-2512,WH-AMD,SF-RS-021,2025-11-10,2025-11-24,Display contest,0.036,Closed
+SCH-2513,WH-AMD,SF-BV-042,2025-11-28,2025-12-08,Distributor margin +2%,0.024,Closed
+SCH-2513,WH-AMD,SF-BV-045,2025-11-28,2025-12-08,Distributor margin +2%,0.024,Closed
+SCH-2513,WH-AMD,SF-BV-046,2025-11-28,2025-12-08,Distributor margin +2%,0.024,Closed
+SCH-2514,WH-BHW,SF-BF-033,2025-12-08,2025-12-15,Quantity slab discount,0.047,Closed
+SCH-2514,WH-BHW,SF-BF-034,2025-12-08,2025-12-15,Quantity slab discount,0.047,Closed
+SCH-2515,WH-IND,SF-ST-053,2025-12-15,2026-01-05,Trade scheme 1+... free,0.041,Closed
+SCH-2515,WH-IND,SF-ST-055,2025-12-15,2026-01-05,Trade scheme 1+... free,0.041,Closed
+SCH-2515,WH-IND,SF-ST-058,2025-12-15,2026-01-05,Trade scheme 1+... free,0.041,Closed
+SCH-2516,WH-BHW,SF-BF-031,2026-01-10,2026-01-24,Quantity slab discount,0.051,Closed
+SCH-2516,WH-BHW,SF-BF-032,2026-01-10,2026-01-24,Quantity slab discount,0.051,Closed
+SCH-2516,WH-BHW,SF-BF-033,2026-01-10,2026-01-24,Quantity slab discount,0.051,Closed
+SCH-2516,WH-BHW,SF-BF-034,2026-01-10,2026-01-24,Quantity slab discount,0.051,Closed
+SCH-2517,WH-IND,SF-BF-031,2026-01-15,2026-02-05,Quantity slab discount,0.024,Closed
+SCH-2517,WH-IND,SF-BF-032,2026-01-15,2026-02-05,Quantity slab discount,0.024,Closed
+SCH-2517,WH-IND,SF-BF-033,2026-01-15,2026-02-05,Quantity slab discount,0.024,Closed
+SCH-2517,WH-IND,SF-BF-035,2026-01-15,2026-02-05,Quantity slab discount,0.024,Closed
+SCH-2518,WH-PUN,SF-ST-052,2026-02-11,2026-02-21,Display contest,0.029,Closed
+SCH-2518,WH-PUN,SF-ST-054,2026-02-11,2026-02-21,Display contest,0.029,Closed
+SCH-2519,WH-AMD,SF-BF-031,2026-03-03,2026-03-10,Consumer offer: price off,0.033,Closed
+SCH-2519,WH-AMD,SF-BF-032,2026-03-03,2026-03-10,Consumer offer: price off,0.033,Closed
+SCH-2519,WH-AMD,SF-BF-033,2026-03-03,2026-03-10,Consumer offer: price off,0.033,Closed
+SCH-2519,WH-AMD,SF-BF-034,2026-03-03,2026-03-10,Consumer offer: price off,0.033,Closed
+SCH-2519,WH-AMD,SF-BF-035,2026-03-03,2026-03-10,Consumer offer: price off,0.033,Closed
+SCH-2520,WH-SUR,SF-ST-053,2026-03-07,2026-03-28,Quantity slab discount,0.042,Closed
+SCH-2520,WH-SUR,SF-ST-056,2026-03-07,2026-03-28,Quantity slab discount,0.042,Closed
+SCH-2521,WH-BHW,SF-KH-003,2026-03-08,2026-03-23,Consumer offer: price off,0.033,Closed
+SCH-2521,WH-BHW,SF-KH-006,2026-03-08,2026-03-23,Consumer offer: price off,0.033,Closed
+SCH-2521,WH-BHW,SF-NM-013,2026-03-08,2026-03-23,Consumer offer: price off,0.033,Closed
+SCH-2523,WH-IND,SF-BV-042,2026-03-09,2026-03-19,Trade scheme 1+... free,0.048,Closed
+SCH-2523,WH-IND,SF-BV-046,2026-03-09,2026-03-19,Trade scheme 1+... free,0.048,Closed
+SCH-2522,WH-PUN,SF-BV-041,2026-03-11,2026-04-01,Consumer offer: price off,0.036,Closed
+SCH-2522,WH-PUN,SF-BV-045,2026-03-11,2026-04-01,Consumer offer: price off,0.036,Closed
+SCH-2522,WH-PUN,SF-BV-046,2026-03-11,2026-04-01,Consumer offer: price off,0.036,Closed
+SCH-2522,WH-PUN,SF-BV-047,2026-03-11,2026-04-01,Consumer offer: price off,0.036,Closed
+SCH-2525,WH-PUN,SF-KH-001,2026-04-13,2026-05-04,Trade scheme 1+... free,0.03,Closed
+SCH-2525,WH-PUN,SF-KH-003,2026-04-13,2026-05-04,Trade scheme 1+... free,0.03,Closed
+SCH-2525,WH-PUN,SF-NM-015,2026-04-13,2026-05-04,Trade scheme 1+... free,0.03,Closed
+SCH-2524,WH-AMD,SF-NM-011,2026-04-15,2026-04-29,Quantity slab discount,0.054,Closed
+SCH-2524,WH-AMD,SF-NM-018,2026-04-15,2026-04-29,Quantity slab discount,0.054,Closed
+SCH-2524,WH-AMD,SF-RS-022,2026-04-15,2026-04-29,Quantity slab discount,0.054,Closed
+SCH-2527,WH-IND,SF-BF-031,2026-06-01,2026-06-11,Trade scheme 1+... free,0.024,Closed
+SCH-2527,WH-IND,SF-BF-034,2026-06-01,2026-06-11,Trade scheme 1+... free,0.024,Closed
+SCH-2527,WH-IND,SF-BF-035,2026-06-01,2026-06-11,Trade scheme 1+... free,0.024,Closed
+SCH-2526,WH-PUN,SF-BV-044,2026-06-10,2026-06-20,Consumer offer: price off,0.027,Closed
+SCH-2526,WH-PUN,SF-BV-047,2026-06-10,2026-06-20,Consumer offer: price off,0.027,Closed
+SCH-2531,WH-IND,SF-NM-015,2026-06-28,2026-07-19,Trade scheme 1+... free,0.023,Closed
+SCH-2531,WH-IND,SF-NM-016,2026-06-28,2026-07-19,Trade scheme 1+... free,0.023,Closed
+SCH-2530,WH-PUN,SF-KH-002,2026-07-01,2026-07-15,Quantity slab discount,0.021,Closed
+SCH-2530,WH-PUN,SF-NM-018,2026-07-01,2026-07-15,Quantity slab discount,0.021,Closed
+SCH-2530,WH-PUN,SF-RS-022,2026-07-01,2026-07-15,Quantity slab discount,0.021,Closed
+SCH-2529,WH-BHW,SF-KH-003,2026-07-06,2026-07-16,Distributor margin +2%,0.052,Closed
+SCH-2529,WH-BHW,SF-RS-021,2026-07-06,2026-07-16,Distributor margin +2%,0.052,Closed
+SCH-2529,WH-BHW,SF-RS-022,2026-07-06,2026-07-16,Distributor margin +2%,0.052,Closed
+SCH-2529,WH-BHW,SF-RS-024,2026-07-06,2026-07-16,Distributor margin +2%,0.052,Closed
+SCH-2528,WH-AMD,SF-BF-032,2026-07-09,2026-07-24,Consumer offer: price off,0.025,Closed
+SCH-2528,WH-AMD,SF-BF-034,2026-07-09,2026-07-24,Consumer offer: price off,0.025,Closed
+SCH-2533,WH-BHW,SF-BF-031,2026-07-28,2026-08-18,Distributor margin +2%,0.059,Closed
+SCH-2533,WH-BHW,SF-BF-032,2026-07-28,2026-08-18,Distributor margin +2%,0.059,Closed
+SCH-2533,WH-BHW,SF-BF-035,2026-07-28,2026-08-18,Distributor margin +2%,0.059,Closed
+SCH-2532,WH-AMD,SF-BF-031,2026-08-09,2026-08-30,Trade scheme 1+... free,0.054,Closed
+SCH-2532,WH-AMD,SF-BF-032,2026-08-09,2026-08-30,Trade scheme 1+... free,0.054,Closed
+SCH-2532,WH-AMD,SF-BF-033,2026-08-09,2026-08-30,Trade scheme 1+... free,0.054,Closed
+SCH-2532,WH-AMD,SF-BF-034,2026-08-09,2026-08-30,Trade scheme 1+... free,0.054,Closed
+SCH-2532,WH-AMD,SF-BF-035,2026-08-09,2026-08-30,Trade scheme 1+... free,0.054,Closed
+SCH-2534,WH-IND,SF-BV-043,2026-08-12,2026-08-26,Display contest,0.054,Closed
+SCH-2534,WH-IND,SF-BV-044,2026-08-12,2026-08-26,Display contest,0.054,Closed
+SCH-2534,WH-IND,SF-BV-048,2026-08-12,2026-08-26,Display contest,0.054,Closed
+SCH-2537,WH-PUN,SF-KH-001,2026-08-30,2026-09-09,Distributor margin +2%,0.03,Closed
+SCH-2537,WH-PUN,SF-KH-004,2026-08-30,2026-09-09,Distributor margin +2%,0.03,Closed
+SCH-2537,WH-PUN,SF-NM-017,2026-08-30,2026-09-09,Distributor margin +2%,0.03,Closed
+SCH-2538,WH-IND,SF-ST-052,2026-09-09,2026-09-30,Quantity slab discount,0.036,Closed
+SCH-2538,WH-IND,SF-ST-053,2026-09-09,2026-09-30,Quantity slab discount,0.036,Closed
+SCH-2538,WH-IND,SF-ST-054,2026-09-09,2026-09-30,Quantity slab discount,0.036,Closed
+SCH-2538,WH-IND,SF-ST-058,2026-09-09,2026-09-30,Quantity slab discount,0.036,Closed
+SCH-2535,WH-AMD,SF-BV-042,2026-09-10,2026-10-01,Display contest,0.045,Closed
+SCH-2535,WH-AMD,SF-BV-048,2026-09-10,2026-10-01,Display contest,0.045,Closed
+SCH-2536,WH-BHW,SF-BV-042,2026-09-11,2026-09-25,Consumer offer: price off,0.057,Closed
+SCH-2536,WH-BHW,SF-BV-045,2026-09-11,2026-09-25,Consumer offer: price off,0.057,Closed
+SCH-2542,WH-IND,SF-BF-032,2026-09-24,2026-10-08,Distributor margin +2%,0.056,Closed
+SCH-2542,WH-IND,SF-BF-033,2026-09-24,2026-10-08,Distributor margin +2%,0.056,Closed
+SCH-2542,WH-IND,SF-BF-034,2026-09-24,2026-10-08,Distributor margin +2%,0.056,Closed
+SCH-2539,WH-AMD,SF-ST-054,2026-09-25,2026-10-09,Trade scheme 1+... free,0.028,Closed
+SCH-2539,WH-AMD,SF-ST-057,2026-09-25,2026-10-09,Trade scheme 1+... free,0.028,Closed
+SCH-2540,WH-SUR,SF-NM-012,2026-09-26,2026-10-11,Trade scheme 1+... free,0.025,Closed
+SCH-2540,WH-SUR,SF-RS-023,2026-09-26,2026-10-11,Trade scheme 1+... free,0.025,Closed
+SCH-2541,WH-PUN,SF-KH-001,2026-09-28,2026-10-08,Trade scheme 1+... free,0.06,Closed
+SCH-2541,WH-PUN,SF-KH-005,2026-09-28,2026-10-08,Trade scheme 1+... free,0.06,Closed
+SCH-2541,WH-PUN,SF-RS-023,2026-09-28,2026-10-08,Trade scheme 1+... free,0.06,Closed
+SCH-2541,WH-PUN,SF-RS-024,2026-09-28,2026-10-08,Trade scheme 1+... free,0.06,Closed
+SCH-2543,WH-AMD,SF-BV-041,2026-11-04,2026-11-25,Distributor margin +2%,0.042,Closed
+SCH-2543,WH-AMD,SF-BV-045,2026-11-04,2026-11-25,Distributor margin +2%,0.042,Closed
+SCH-2543,WH-AMD,SF-BV-047,2026-11-04,2026-11-25,Distributor margin +2%,0.042,Closed
+SCH-2544,WH-IND,SF-ST-051,2026-11-26,2026-12-06,Consumer offer: price off,0.045,Closed
+SCH-2544,WH-IND,SF-ST-056,2026-11-26,2026-12-06,Consumer offer: price off,0.045,Closed
+SCH-2990,WH-SUR,SF-KH-001,2026-12-01,2026-12-15,Trade scheme: 1 case free on 10,0.05,Closed
+SCH-2990,WH-SUR,SF-KH-002,2026-12-01,2026-12-15,Trade scheme: 1 case free on 10,0.05,Closed
+SCH-2990,WH-SUR,SF-KH-003,2026-12-01,2026-12-15,Trade scheme: 1 case free on 10,0.05,Closed
+SCH-2990,WH-SUR,SF-NM-011,2026-12-01,2026-12-15,Trade scheme: 1 case free on 10,0.05,Closed
+SCH-2990,WH-SUR,SF-NM-015,2026-12-01,2026-12-15,Trade scheme: 1 case free on 10,0.05,Closed
+SCH-2991,WH-SUR,SF-KH-001,2026-12-29,2027-01-14,Uttarayan display contest,0.03,Planned
+SCH-2991,WH-SUR,SF-KH-002,2026-12-29,2027-01-14,Uttarayan display contest,0.03,Planned
+SCH-2991,WH-SUR,SF-KH-006,2026-12-29,2027-01-14,Uttarayan display contest,0.03,Planned
+SCH-2991,WH-SUR,SF-NM-014,2026-12-29,2027-01-14,Uttarayan display contest,0.03,Planned

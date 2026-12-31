@@ -1,0 +1,41 @@
+item_code,product,category,cost_per_case,price_per_case,margin_per_case,shelf_life_days,cases_per_pallet,factory
+SF-KH-001,Methi Khakhra 200 g,Snacks,480,590,110,120,54,PL-SAN
+SF-KH-002,Masala Khakhra 200 g,Snacks,470,575,105,120,54,PL-SAN
+SF-KH-003,Jeera Khakhra 200 g,Snacks,465,570,105,120,54,PL-SAN
+SF-KH-004,Plain Khakhra 200 g,Snacks,440,540,100,120,54,PL-SAN
+SF-KH-005,Bajra Khakhra 200 g,Snacks,470,580,110,120,54,PL-SAN
+SF-KH-006,Methi Khakhra 400 g Family Pack,Snacks,760,930,170,120,30,PL-SAN
+SF-NM-011,Bhavnagri Gathiya 400 g,Snacks,1180,1440,260,90,30,PL-SAN
+SF-NM-012,Ratlami Sev 400 g,Snacks,1150,1400,250,90,30,PL-SAN
+SF-NM-013,Khatta Meetha Mix 400 g,Snacks,1120,1370,250,90,30,PL-SAN
+SF-NM-014,Chakri 200 g,Snacks,760,930,170,90,30,PL-SAN
+SF-NM-015,Moong Dal Namkeen 200 g,Snacks,720,880,160,90,30,PL-SAN
+SF-NM-016,Aloo Bhujia 1 kg,Snacks,1650,2010,360,90,30,PL-SAN
+SF-NM-017,Fafda 250 g,Snacks,690,850,160,60,30,PL-SAN
+SF-NM-018,Mathiya 400 g,Snacks,1230,1500,270,90,30,PL-SAN
+SF-RS-021,Roasted Chana 400 g,Snacks,600,750,150,180,30,PL-RAJ
+SF-RS-022,Roasted Chana Masala 200 g,Snacks,420,525,105,180,30,PL-RAJ
+SF-RS-023,Roasted Peanuts Salted 200 g,Snacks,690,860,170,150,30,PL-RAJ
+SF-RS-024,Roasted Makhana Peri Peri 60 g,Snacks,1480,1840,360,180,16,PL-RAJ
+SF-BF-031,Masala Oats 500 g,Breakfast,725,940,215,180,30,PL-SAN
+SF-BF-032,Rolled Oats 1 kg,Breakfast,1050,1340,290,270,30,PL-SAN
+SF-BF-033,Poha Thick 1 kg,Breakfast,1010,1220,210,240,30,PL-SAN
+SF-BF-034,Upma Rava Mix 500 g,Breakfast,790,980,190,180,30,PL-SAN
+SF-BF-035,Masala Oats 40 g Sachet,Breakfast,620,790,170,180,54,PL-SAN
+SF-BV-041,Mango Drink 200 ml,Beverages,360,450,90,180,54,PL-VAP
+SF-BV-042,Mango Drink 600 ml PET,Beverages,610,760,150,180,40,PL-VAP
+SF-BV-043,Mango Drink 1.2 L PET,Beverages,560,700,140,180,36,PL-VAP
+SF-BV-044,Guava Drink 200 ml,Beverages,350,440,90,180,54,PL-VAP
+SF-BV-045,Litchi Drink 200 ml,Beverages,365,455,90,180,54,PL-VAP
+SF-BV-046,Jaljeera 200 ml,Beverages,300,380,80,150,54,PL-VAP
+SF-BV-047,Kokum Sharbat 750 ml,Beverages,840,1060,220,365,45,PL-VAP
+SF-BV-048,Nimbu Pani 200 ml,Beverages,290,370,80,150,54,PL-VAP
+SF-ST-051,Sunflower Oil 1 L Pouch,Staples,1500,1690,190,270,54,PL-RAJ
+SF-ST-052,Sunflower Oil 5 L Jar,Staples,2480,2790,310,270,36,PL-RAJ
+SF-ST-053,Groundnut Oil 1 L Pouch,Staples,1980,2210,230,270,54,PL-RAJ
+SF-ST-054,Groundnut Oil 15 kg Tin,Staples,2600,2900,300,270,61,PL-RAJ
+SF-ST-055,Besan 500 g,Staples,960,1140,180,180,30,PL-RAJ
+SF-ST-056,Chana Dal 1 kg,Staples,1820,2120,300,270,36,PL-RAJ
+SF-ST-057,Toor Dal 1 kg,Staples,2560,2940,380,270,36,PL-RAJ
+SF-ST-058,Chakki Atta 5 kg,Staples,760,880,120,90,30,PL-RAJ
+SF-ST-059,Iodised Salt 1 kg,Staples,360,430,70,730,39,PL-RAJ

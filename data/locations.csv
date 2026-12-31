@@ -1,0 +1,9 @@
+location,city,state,type
+WH-AMD,Ahmedabad,Gujarat,warehouse
+WH-SUR,Surat,Gujarat,warehouse
+WH-BHW,Bhiwandi,Maharashtra,warehouse
+WH-PUN,Pune,Maharashtra,warehouse
+WH-IND,Indore,Madhya Pradesh,warehouse
+PL-SAN,Sanand,Gujarat,factory
+PL-VAP,Vapi,Gujarat,factory
+PL-RAJ,Rajkot,Gujarat,factory
